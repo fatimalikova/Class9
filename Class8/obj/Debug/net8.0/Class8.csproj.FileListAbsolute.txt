@@ -1,0 +1,14 @@
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\bin\Debug\net8.0\Class8.exe
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\bin\Debug\net8.0\Class8.deps.json
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\bin\Debug\net8.0\Class8.runtimeconfig.json
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\bin\Debug\net8.0\Class8.dll
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\bin\Debug\net8.0\Class8.pdb
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.AssemblyInfoInputs.cache
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.AssemblyInfo.cs
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.csproj.CoreCompileInputs.cache
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.dll
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\refint\Class8.dll
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.pdb
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\Class8.genruntimeconfig.cache
+C:\Users\fatimakhm\Desktop\Class8\Class8\Class8\obj\Debug\net8.0\ref\Class8.dll
