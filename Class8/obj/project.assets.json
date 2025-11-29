@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\fatimakhm\\Desktop\\Class8\\Class8\\Class8\\Class8.csproj",
-      "projectName": "Class8",
-      "projectPath": "C:\\Users\\fatimakhm\\Desktop\\Class8\\Class8\\Class8\\Class8.csproj",
+      "projectUniqueName": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\Class9.csproj",
+      "projectName": "Class9",
+      "projectPath": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\Class9.csproj",
       "packagesPath": "C:\\Users\\fatimakhm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\fatimakhm\\Desktop\\Class8\\Class8\\Class8\\obj\\",
+      "outputPath": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -52,7 +52,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net8.0": {
@@ -73,7 +73,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100-rc.1.25451.107/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

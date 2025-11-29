@@ -2,7 +2,7 @@
 var filePath = Path.Combine(currentPath, "text.txt");
 
 
-string path = "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class9\\text.txt";
+string path = "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\text.txt";
 
 Random rand = new Random();
 using (StreamWriter writer = new StreamWriter(path)) 

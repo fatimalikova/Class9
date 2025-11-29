@@ -1,0 +1,15 @@
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\bin\Debug\net8.0\Class9.exe
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\bin\Debug\net8.0\Class9.deps.json
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\bin\Debug\net8.0\Class9.runtimeconfig.json
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\bin\Debug\net8.0\Class9.dll
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\bin\Debug\net8.0\Class9.pdb
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.AssemblyInfoInputs.cache
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.AssemblyInfo.cs
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.csproj.CoreCompileInputs.cache
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.sourcelink.json
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.dll
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\refint\Class9.dll
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.pdb
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\Class9.genruntimeconfig.cache
+C:\Users\fatimakhm\Desktop\Class9\Class9\Class8\obj\Debug\net8.0\ref\Class9.dll
