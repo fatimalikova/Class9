@@ -5,6 +5,18 @@
     {
       "AbsoluteMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|c:\\users\\fatimakhm\\desktop\\class9\\class9\\class8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|solutionrelative:class8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|c:\\users\\fatimakhm\\desktop\\class9\\class9\\class8\\task2\\timestamps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|solutionrelative:class8\\task2\\timestamps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|c:\\users\\fatimakhm\\desktop\\class9\\class9\\class8\\secondtext.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|solutionrelative:class8\\secondtext.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|c:\\users\\fatimakhm\\desktop\\class9\\class9\\class8\\text.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{601FE107-F9A7-4B28-9E00-644A8921FAC0}|Class8\\Class9.csproj|solutionrelative:class8\\text.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +26,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "secondtext.txt",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\secondtext.txt",
+              "RelativeDocumentMoniker": "Class8\\secondtext.txt",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\secondtext.txt",
+              "RelativeToolTip": "Class8\\secondtext.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-29T07:22:55.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "text.txt",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\text.txt",
+              "RelativeDocumentMoniker": "Class8\\text.txt",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\text.txt",
+              "RelativeToolTip": "Class8\\text.txt",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-29T07:12:58.414Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Timestamps.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\Task2\\Timestamps.cs",
+              "RelativeDocumentMoniker": "Class8\\Task2\\Timestamps.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\Task2\\Timestamps.cs",
+              "RelativeToolTip": "Class8\\Task2\\Timestamps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:10:34.502Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -28,7 +79,7 @@
               "RelativeDocumentMoniker": "Class8\\Program.cs",
               "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\Class9\\Class9\\Class8\\Program.cs*",
               "RelativeToolTip": "Class8\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABOAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-29T06:53:06.43Z",
               "EditorCaption": ""
